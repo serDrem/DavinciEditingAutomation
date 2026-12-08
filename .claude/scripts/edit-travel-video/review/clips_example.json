@@ -1,0 +1,38 @@
+{
+  "title": "Sample clip review",
+  "subtitle": "Synthetic example \u00b7 replace with your own approved media list",
+  "clips": [
+    {
+      "label": "001",
+      "path": "/path/to/media/clip-001.mp4",
+      "place": "Sample location",
+      "start": 0.5,
+      "description": "A short establishing shot followed by a steady view of the location.",
+      "recommendation": "Shorten",
+      "note": "Keep the clearest few seconds.",
+      "keep": [
+        [
+          2,
+          6
+        ]
+      ],
+      "maybe": []
+    },
+    {
+      "label": "002",
+      "path": "/path/to/media/clip-002.mp4",
+      "place": "Sample activity",
+      "start": 0.5,
+      "description": "An activity shot with a brief camera movement near the end.",
+      "recommendation": "Review",
+      "note": "Check whether the ending is useful.",
+      "keep": [],
+      "maybe": [
+        [
+          1,
+          4
+        ]
+      ]
+    }
+  ]
+}
